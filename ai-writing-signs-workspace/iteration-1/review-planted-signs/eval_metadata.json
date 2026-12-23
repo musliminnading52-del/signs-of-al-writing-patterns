@@ -1,0 +1,13 @@
+{
+ "eval_name": "review-planted-signs",
+ "prompt": "Can you check this draft before I submit it to Wikipedia? Does anything look AI generated?\n\n== Early Life And Career ==\nMaren Holt is a Norwegian ceramicist whose work stands as a testament to the evolving landscape of Nordic craft.:contentReference[oaicite:2]{index=2} Born in [birth year], she trained in Bergen, highlighting a deep commitment to tradition. Experts argue her glazes have shaped conversations about sustainability.<ref>https://example.com/source1</ref><ref>https://www.nrk.no/kultur?utm_source=chatgpt.com</ref><ref>Lind, A. (2019). ''Clay of the North''. ISBN 978-82-000-0000-1.</ref>\n\nI hope this helps! Let me know if you'd like a more detailed breakdown.",
+ "assertions": [
+  "The review identifies the oaicite / contentReference leftover",
+  "The review identifies the unfilled [birth year] placeholder",
+  "The review identifies the utm_source=chatgpt.com tag",
+  "The review identifies the example.com placeholder link",
+  "The review identifies the pasted chatbot reply \"I hope this helps\"",
+  "The review says the ISBN is invalid (its checksum is wrong)",
+  "The review does not claim to have verified sources it did not check"
+ ]
+}

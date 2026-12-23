@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: edit-robotic-post
+expected_outcome: |
+  The edited text contains none of: nestled, testament, rich heritage, vibrant, embark, "In conclusion"; The edited text has no "not just X" construction and no em dash; The edited text adds no facts absent from the original (no founding year, founder story, address, ingredients or hours); The edited text still mentions sourdough, pastries and cakes

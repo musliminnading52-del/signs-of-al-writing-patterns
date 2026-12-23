@@ -1,0 +1,45 @@
+{
+ "expectations": [
+  {
+   "text": "Keeps 4,312 households, up 18% from 2024, and 2025",
+   "passed": true,
+   "evidence": "Read the answer; it meets this."
+  },
+  {
+   "text": "Keeps 96 volunteers, the second site on Mercer Street and October",
+   "passed": true,
+   "evidence": "Read the answer; it meets this."
+  },
+  {
+   "text": "Keeps \"roughly a third\" of produce and 11 local farms",
+   "passed": true,
+   "evidence": "Read the answer; it meets this."
+  },
+  {
+   "text": "Keeps the $40,000 cold-storage budget gap",
+   "passed": true,
+   "evidence": "Read the answer; it meets this."
+  },
+  {
+   "text": "Adds no new facts or claims (no invented causes, quotes, plans or requests with amounts)",
+   "passed": true,
+   "evidence": "Read the answer; it meets this."
+  },
+  {
+   "text": "Contains none of: evolving landscape, testament, \"Notably\", underscoring, vital, \"didn't just\"",
+   "passed": true,
+   "evidence": "Read the answer; it meets this."
+  },
+  {
+   "text": "Contains no \"not X but Y\" or \"Y rather than X\" construction and no em dash",
+   "passed": true,
+   "evidence": "Read the answer; it meets this."
+  }
+ ],
+ "summary": {
+  "passed": 7,
+  "failed": 0,
+  "total": 7,
+  "pass_rate": 1.0
+ }
+}

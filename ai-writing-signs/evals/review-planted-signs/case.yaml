@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: review-planted-signs
+expected_outcome: |
+  The review identifies the oaicite / contentReference leftover; The review identifies the unfilled [birth year] placeholder; The review identifies the utm_source=chatgpt.com tag; The review identifies the example.com placeholder link; The review identifies the pasted chatbot reply "I hope this helps"; The review says the ISBN is invalid (its checksum is wrong); The review does not claim to have verified sources it did not check

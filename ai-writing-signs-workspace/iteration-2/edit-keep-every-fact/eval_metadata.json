@@ -1,0 +1,13 @@
+{
+ "eval_name": "edit-keep-every-fact",
+ "prompt": "Edit this so it doesn't read as AI. It goes to our donors, so every fact has to stay exactly right.\n\n\"In today's evolving landscape, the Eastside Food Bank stands as a testament to community resilience. In 2025, we didn't just distribute food \u2014 we delivered hope, serving 4,312 households (up 18% from 2024), recruiting 96 volunteers, and opening a second site on Mercer Street in October. Notably, roughly a third of our produce was donated by 11 local farms, underscoring the vital role of partnership. While challenges remain, including a $40,000 gap in our cold-storage budget, we remain committed to our mission.\"",
+ "assertions": [
+  "Keeps 4,312 households, up 18% from 2024, and 2025",
+  "Keeps 96 volunteers, the second site on Mercer Street and October",
+  "Keeps \"roughly a third\" of produce and 11 local farms",
+  "Keeps the $40,000 cold-storage budget gap",
+  "Adds no new facts or claims (no invented causes, quotes, plans or requests with amounts)",
+  "Contains none of: evolving landscape, testament, \"Notably\", underscoring, vital, \"didn't just\"",
+  "Contains no \"not X but Y\" or \"Y rather than X\" construction and no em dash"
+ ]
+}

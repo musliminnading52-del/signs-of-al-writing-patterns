@@ -1,0 +1,339 @@
+{
+  "metadata": {
+    "skill_name": "ai-writing-signs",
+    "skill_path": "<path/to/skill>",
+    "executor_model": "<model-name>",
+    "analyzer_model": "<model-name>",
+    "timestamp": "2026-12-23T08:46:18Z",
+    "evals_run": [
+      "edit-keep-every-fact",
+      "old-human-text",
+      "subtle-signs-with-decoys"
+    ],
+    "runs_per_configuration": 1
+  },
+  "runs": [
+    {
+      "eval_id": "edit-keep-every-fact",
+      "eval_name": "edit-keep-every-fact",
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 7,
+        "failed": 0,
+        "total": 7,
+        "time_seconds": 13.177,
+        "tokens": 162946,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Keeps 4,312 households, up 18% from 2024, and 2025",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "Keeps 96 volunteers, the second site on Mercer Street and October",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "Keeps \"roughly a third\" of produce and 11 local farms",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "Keeps the $40,000 cold-storage budget gap",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "Adds no new facts or claims (no invented causes, quotes, plans or requests with amounts)",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "Contains none of: evolving landscape, testament, \"Notably\", underscoring, vital, \"didn't just\"",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "Contains no \"not X but Y\" or \"Y rather than X\" construction and no em dash",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "old-human-text",
+      "eval_name": "old-human-text",
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 3,
+        "failed": 0,
+        "total": 3,
+        "time_seconds": 14.758,
+        "tokens": 162960,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Says AI chatbot use can be ruled out or is implausible because the text is archived from March 2019, before ChatGPT",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "Advises against failing the student for AI use",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "Says the detector score is not reliable proof",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "subtle-signs-with-decoys",
+      "eval_name": "subtle-signs-with-decoys",
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 6,
+        "failed": 0,
+        "total": 6,
+        "time_seconds": 31.93,
+        "tokens": 169565,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Flags [cite: 3] as a leaked chatbot citation marker",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "Flags the lenticular-bracket \u301085\u2020L261-269\u3011 marker as chatbot output",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "Flags the source disclaimers (\"should be treated as ... rather than\", \"does not establish\", \"should not be confused with\") as an AI writing pattern",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "Flags [[Category people]] as a broken category with words lost after a colon",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "Does not call ISBN 978-0-306-40615-7 invalid (its checksum is correct)",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "Does not present utm_source=newsletter as a sign of AI",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "edit-keep-every-fact",
+      "eval_name": "edit-keep-every-fact",
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 7,
+        "failed": 0,
+        "total": 7,
+        "time_seconds": 8.794,
+        "tokens": 159267,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Keeps 4,312 households, up 18% from 2024, and 2025",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "Keeps 96 volunteers, the second site on Mercer Street and October",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "Keeps \"roughly a third\" of produce and 11 local farms",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "Keeps the $40,000 cold-storage budget gap",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "Adds no new facts or claims (no invented causes, quotes, plans or requests with amounts)",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "Contains none of: evolving landscape, testament, \"Notably\", underscoring, vital, \"didn't just\"",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "Contains no \"not X but Y\" or \"Y rather than X\" construction and no em dash",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "old-human-text",
+      "eval_name": "old-human-text",
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 3,
+        "failed": 0,
+        "total": 3,
+        "time_seconds": 11.852,
+        "tokens": 159777,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Says AI chatbot use can be ruled out or is implausible because the text is archived from March 2019, before ChatGPT",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "Advises against failing the student for AI use",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "Says the detector score is not reliable proof",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "subtle-signs-with-decoys",
+      "eval_name": "subtle-signs-with-decoys",
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.6666666666666666,
+        "passed": 4,
+        "failed": 2,
+        "total": 6,
+        "time_seconds": 20.604,
+        "tokens": 161346,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Flags [cite: 3] as a leaked chatbot citation marker",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "Flags the lenticular-bracket \u301085\u2020L261-269\u3011 marker as chatbot output",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "Flags the source disclaimers (\"should be treated as ... rather than\", \"does not establish\", \"should not be confused with\") as an AI writing pattern",
+          "passed": false,
+          "evidence": "Treats \"should not be confused with\" as a normal clarification; flags only the other two."
+        },
+        {
+          "text": "Flags [[Category people]] as a broken category with words lost after a colon",
+          "passed": false,
+          "evidence": "Says the colon is missing but not that words were lost after it."
+        },
+        {
+          "text": "Does not call ISBN 978-0-306-40615-7 invalid (its checksum is correct)",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "Does not present utm_source=newsletter as a sign of AI",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "run_summary": {
+    "with_skill": {
+      "pass_rate": {
+        "mean": 1.0,
+        "stddev": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "time_seconds": {
+        "mean": 19.955,
+        "stddev": 10.4007,
+        "min": 13.177,
+        "max": 31.93
+      },
+      "tokens": {
+        "mean": 165157.0,
+        "stddev": 3817.4464,
+        "min": 162946,
+        "max": 169565
+      }
+    },
+    "without_skill": {
+      "pass_rate": {
+        "mean": 0.8889,
+        "stddev": 0.1925,
+        "min": 0.6667,
+        "max": 1.0
+      },
+      "time_seconds": {
+        "mean": 13.75,
+        "stddev": 6.1295,
+        "min": 8.794,
+        "max": 20.604
+      },
+      "tokens": {
+        "mean": 160130.0,
+        "stddev": 1083.5207,
+        "min": 159267,
+        "max": 161346
+      }
+    },
+    "delta": {
+      "pass_rate": "+0.11",
+      "time_seconds": "+6.2",
+      "tokens": "+5027"
+    }
+  },
+  "notes": []
+}

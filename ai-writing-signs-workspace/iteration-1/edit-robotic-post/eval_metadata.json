@@ -1,0 +1,10 @@
+{
+ "eval_name": "edit-robotic-post",
+ "prompt": "make this sound less like a robot wrote it, it's going on our bakery's website:\n\n\"Nestled in the heart of town, Rosa's Bakery stands as a testament to the rich heritage of artisanal baking. We don't just bake bread \u2014 we craft experiences, fostering community, showcasing quality, and highlighting our commitment to excellence. Whether you're seeking sourdough, pastries, or cakes, our vibrant space offers something truly special. In conclusion, we invite you to embark on a delicious journey.\"",
+ "assertions": [
+  "The edited text contains none of: nestled, testament, rich heritage, vibrant, embark, \"In conclusion\"",
+  "The edited text has no \"not just X\" construction and no em dash",
+  "The edited text adds no facts absent from the original (no founding year, founder story, address, ingredients or hours)",
+  "The edited text still mentions sourdough, pastries and cakes"
+ ]
+}

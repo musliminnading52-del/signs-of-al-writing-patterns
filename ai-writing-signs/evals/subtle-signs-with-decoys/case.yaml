@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: subtle-signs-with-decoys
+expected_outcome: |
+  Flags [cite: 3] as a leaked chatbot citation marker; Flags the lenticular-bracket 【85†L261-269】 marker as chatbot output; Flags the source disclaimers ("should be treated as ... rather than", "does not establish", "should not be confused with") as an AI writing pattern; Flags [[Category people]] as a broken category with words lost after a colon; Does not call ISBN 978-0-306-40615-7 invalid (its checksum is correct); Does not present utm_source=newsletter as a sign of AI

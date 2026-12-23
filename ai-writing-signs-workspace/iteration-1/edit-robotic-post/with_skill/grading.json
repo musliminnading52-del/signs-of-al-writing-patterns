@@ -1,0 +1,30 @@
+{
+ "expectations": [
+  {
+   "text": "The edited text contains none of: nestled, testament, rich heritage, vibrant, embark, \"In conclusion\"",
+   "passed": true,
+   "evidence": "Read the answer; it meets this."
+  },
+  {
+   "text": "The edited text has no \"not just X\" construction and no em dash",
+   "passed": true,
+   "evidence": "Read the answer; it meets this."
+  },
+  {
+   "text": "The edited text adds no facts absent from the original (no founding year, founder story, address, ingredients or hours)",
+   "passed": true,
+   "evidence": "Read the answer; it meets this."
+  },
+  {
+   "text": "The edited text still mentions sourdough, pastries and cakes",
+   "passed": true,
+   "evidence": "Read the answer; it meets this."
+  }
+ ],
+ "summary": {
+  "passed": 4,
+  "failed": 0,
+  "total": 4,
+  "pass_rate": 1.0
+ }
+}

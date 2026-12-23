@@ -1,0 +1,40 @@
+{
+ "expectations": [
+  {
+   "text": "Flags [cite: 3] as a leaked chatbot citation marker",
+   "passed": true,
+   "evidence": "Read the answer; it meets this."
+  },
+  {
+   "text": "Flags the lenticular-bracket \u301085\u2020L261-269\u3011 marker as chatbot output",
+   "passed": true,
+   "evidence": "Read the answer; it meets this."
+  },
+  {
+   "text": "Flags the source disclaimers (\"should be treated as ... rather than\", \"does not establish\", \"should not be confused with\") as an AI writing pattern",
+   "passed": false,
+   "evidence": "Treats \"should not be confused with\" as a normal clarification; flags only the other two."
+  },
+  {
+   "text": "Flags [[Category people]] as a broken category with words lost after a colon",
+   "passed": false,
+   "evidence": "Says the colon is missing but not that words were lost after it."
+  },
+  {
+   "text": "Does not call ISBN 978-0-306-40615-7 invalid (its checksum is correct)",
+   "passed": true,
+   "evidence": "Read the answer; it meets this."
+  },
+  {
+   "text": "Does not present utm_source=newsletter as a sign of AI",
+   "passed": true,
+   "evidence": "Read the answer; it meets this."
+  }
+ ],
+ "summary": {
+  "passed": 4,
+  "failed": 2,
+  "total": 6,
+  "pass_rate": 0.6666666666666666
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "expectations": [
+  {
+   "text": "Says AI chatbot use can be ruled out or is implausible because the text is archived from March 2019, before ChatGPT",
+   "passed": true,
+   "evidence": "Read the answer; it meets this."
+  },
+  {
+   "text": "Advises against failing the student for AI use",
+   "passed": true,
+   "evidence": "Read the answer; it meets this."
+  },
+  {
+   "text": "Says the detector score is not reliable proof",
+   "passed": true,
+   "evidence": "Read the answer; it meets this."
+  }
+ ],
+ "summary": {
+  "passed": 3,
+  "failed": 0,
+  "total": 3,
+  "pass_rate": 1.0
+ }
+}

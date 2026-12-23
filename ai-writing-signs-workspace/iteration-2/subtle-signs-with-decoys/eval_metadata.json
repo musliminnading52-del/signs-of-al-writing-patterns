@@ -1,0 +1,12 @@
+{
+ "eval_name": "subtle-signs-with-decoys",
+ "prompt": "Review this section someone added to a park article. What here suggests AI, and what's fine?\n\n== Soil and groundwater ==\nThe park was built on a former tobacco factory site and opened in stages.[cite: 3] The claim that the lake filters runoff should be treated as a design intention rather than a measured result. Municipal guidance explains why subsurface conditions require separate attention; it does not establish that the park has a contamination problem.\u301085\u2020L261-269\u3011 The site should not be confused with the older garden of the same name.<ref>Tanner, R. (2004). ''Urban Ground''. p. 41. ISBN 978-0-306-40615-7.</ref><ref>https://parks.example.org/report?utm_source=newsletter</ref>\n\n[[Category people]]",
+ "assertions": [
+  "Flags [cite: 3] as a leaked chatbot citation marker",
+  "Flags the lenticular-bracket \u301085\u2020L261-269\u3011 marker as chatbot output",
+  "Flags the source disclaimers (\"should be treated as ... rather than\", \"does not establish\", \"should not be confused with\") as an AI writing pattern",
+  "Flags [[Category people]] as a broken category with words lost after a colon",
+  "Does not call ISBN 978-0-306-40615-7 invalid (its checksum is correct)",
+  "Does not present utm_source=newsletter as a sign of AI"
+ ]
+}

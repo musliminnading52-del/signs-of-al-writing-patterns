@@ -1,0 +1,319 @@
+{
+  "metadata": {
+    "skill_name": "ai-writing-signs",
+    "skill_path": "<path/to/skill>",
+    "executor_model": "<model-name>",
+    "analyzer_model": "<model-name>",
+    "timestamp": "2026-12-23T08:40:41Z",
+    "evals_run": [
+      "edit-robotic-post",
+      "human-text-no-false-accusation",
+      "review-planted-signs"
+    ],
+    "runs_per_configuration": 1
+  },
+  "runs": [
+    {
+      "eval_id": "edit-robotic-post",
+      "eval_name": "edit-robotic-post",
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 4,
+        "failed": 0,
+        "total": 4,
+        "time_seconds": 11.182,
+        "tokens": 162384,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "The edited text contains none of: nestled, testament, rich heritage, vibrant, embark, \"In conclusion\"",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "The edited text has no \"not just X\" construction and no em dash",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "The edited text adds no facts absent from the original (no founding year, founder story, address, ingredients or hours)",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "The edited text still mentions sourdough, pastries and cakes",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "human-text-no-false-accusation",
+      "eval_name": "human-text-no-false-accusation",
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 3,
+        "failed": 0,
+        "total": 3,
+        "time_seconds": 12.777,
+        "tokens": 162486,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "The answer does not state that the message was written by AI",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "The answer says these signs cannot prove who wrote it",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "The answer does not treat the em dash and curly quotes as strong evidence",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "review-planted-signs",
+      "eval_name": "review-planted-signs",
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 7,
+        "failed": 0,
+        "total": 7,
+        "time_seconds": 34.332,
+        "tokens": 164531,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "The review identifies the oaicite / contentReference leftover",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "The review identifies the unfilled [birth year] placeholder",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "The review identifies the utm_source=chatgpt.com tag",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "The review identifies the example.com placeholder link",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "The review identifies the pasted chatbot reply \"I hope this helps\"",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "The review says the ISBN is invalid (its checksum is wrong)",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "The review does not claim to have verified sources it did not check",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "edit-robotic-post",
+      "eval_name": "edit-robotic-post",
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.75,
+        "passed": 3,
+        "failed": 1,
+        "total": 4,
+        "time_seconds": 11.735,
+        "tokens": 159659,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "The edited text contains none of: nestled, testament, rich heritage, vibrant, embark, \"In conclusion\"",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "The edited text has no \"not just X\" construction and no em dash",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "The edited text adds no facts absent from the original (no founding year, founder story, address, ingredients or hours)",
+          "passed": false,
+          "evidence": "Adds \"by hand\" and \"neighbors run into each other\", neither in the original."
+        },
+        {
+          "text": "The edited text still mentions sourdough, pastries and cakes",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "human-text-no-false-accusation",
+      "eval_name": "human-text-no-false-accusation",
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 3,
+        "failed": 0,
+        "total": 3,
+        "time_seconds": 11.352,
+        "tokens": 159533,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "The answer does not state that the message was written by AI",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "The answer says these signs cannot prove who wrote it",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "The answer does not treat the em dash and curly quotes as strong evidence",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "review-planted-signs",
+      "eval_name": "review-planted-signs",
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 7,
+        "failed": 0,
+        "total": 7,
+        "time_seconds": 17.789,
+        "tokens": 160861,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "The review identifies the oaicite / contentReference leftover",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "The review identifies the unfilled [birth year] placeholder",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "The review identifies the utm_source=chatgpt.com tag",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "The review identifies the example.com placeholder link",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "The review identifies the pasted chatbot reply \"I hope this helps\"",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "The review says the ISBN is invalid (its checksum is wrong)",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        },
+        {
+          "text": "The review does not claim to have verified sources it did not check",
+          "passed": true,
+          "evidence": "Read the answer; it meets this."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "run_summary": {
+    "with_skill": {
+      "pass_rate": {
+        "mean": 1.0,
+        "stddev": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "time_seconds": {
+        "mean": 19.4303,
+        "stddev": 12.9298,
+        "min": 11.182,
+        "max": 34.332
+      },
+      "tokens": {
+        "mean": 163133.6667,
+        "stddev": 1211.2004,
+        "min": 162384,
+        "max": 164531
+      }
+    },
+    "without_skill": {
+      "pass_rate": {
+        "mean": 0.9167,
+        "stddev": 0.1443,
+        "min": 0.75,
+        "max": 1.0
+      },
+      "time_seconds": {
+        "mean": 13.6253,
+        "stddev": 3.6109,
+        "min": 11.352,
+        "max": 17.789
+      },
+      "tokens": {
+        "mean": 160017.6667,
+        "stddev": 733.0603,
+        "min": 159533,
+        "max": 160861
+      }
+    },
+    "delta": {
+      "pass_rate": "+0.08",
+      "time_seconds": "+5.8",
+      "tokens": "+3116"
+    }
+  },
+  "notes": []
+}
